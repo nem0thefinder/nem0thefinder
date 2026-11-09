@@ -34,7 +34,7 @@ Security Analyst [@hackenproof](https://hackenproof.com/)
 |:------|:---------|:------:|:--------------|:---------|:--------:|:------:|
 |1|[HackenProof](https://hackenproof.com/)|[ADI Predictstreet](https://adipredictstreet.com/)|![](https://img.shields.io/badge/-PredictionMarket-violet)|Solidity|1C,1L|🔒|
 |2|[HackenProof](https://hackenproof.com/)|[Stabillion](https://stabillon.com/)|![](https://img.shields.io/badge/-StableCoin-yellow)|Solidity|1M,7L|🔒|
-|2|[HackenProof](https://hackenproof.com/)|[HoodHouse](https://hoodhouse.io/)|![](https://img.shields.io/badge/-Launchpad-brown)|Solidity|2L,1I|🔒|
+|3|[HackenProof](https://hackenproof.com/)|[HoodHouse](https://hoodhouse.io/)|![](https://img.shields.io/badge/-Launchpad-brown)|Solidity|2L,1I|🔒|
 ## Background
 - **Education:** B.Sc. in Computer Science (2025)
 - **Security Training:** Self-taught via competitive audits & Audit Reports
