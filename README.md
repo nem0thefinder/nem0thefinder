@@ -1,5 +1,5 @@
 ## About
-Security Researcher [@hackenproof](https://hackenproof.com/)
+Application Security Engineer | Security Researcher [@hackenproof](https://hackenproof.com/)
 ## Security Stats
 - **Active Since:** January 2025
 - **Public Audits:** 5
