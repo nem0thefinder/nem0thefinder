@@ -32,7 +32,7 @@ Security Analyst [@hackenproof](https://hackenproof.com/)
 ## Private Audits
 | Nonce | Company | Protocol | Protocol Type | Language | Findings | Report | 
 |:------|:---------|:------:|:--------------|:---------|:--------:|:------:|
-|1|[HackenProof](https://hackenproof.com/)|[ADI Predictstreet](https://adipredictstreet.com/)|![](https://img.shields.io/badge/-PredictionMarket-violet)|Solidity|1C,1L|🔒|
+|1|[HackenProof](https://hackenproof.com/)|[ADI Predictstreet](https://adipredictstreet.com/)|![](https://img.shields.io/badge/-PredictionMarket-violet)|Solidity|1C,1L|[📄](https://github.com/nem0thefinder/Audits/blob/main/reports/2026-10-ADI-Predictstreet.md)|
 |2|[HackenProof](https://hackenproof.com/)|[Stabillion](https://stabillon.com/)|![](https://img.shields.io/badge/-StableCoin-yellow)|Solidity|1M,7L|🔒|
 |3|[HackenProof](https://hackenproof.com/)|[HoodHouse](https://hoodhouse.io/)|![](https://img.shields.io/badge/-Launchpad-brown)|Solidity|2L,1I|🔒|
 ## Background
